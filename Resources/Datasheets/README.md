@@ -6,7 +6,7 @@ This folder contains component datasheets used during project development.
 
 | Component | Description | Datasheet |
 |---|---|---|
-| `ESP32-S3-WROOM-1` | ESP32-S3 MCU Module with Antenna | [View PDF](./esp32-s3-wroom-1_datasheet_en.pdf) |
+| `ESP32-S3-WROOM-1` | ESP32-S3 MCU Module with Built-In Antenna | [View PDF](./esp32-s3-wroom-1_datasheet_en.pdf) |
 | `Another-Component` | Brief component description | [View PDF](./Another-Component.pdf) |
 
 ## Notes
