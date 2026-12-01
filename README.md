@@ -1,52 +1,32 @@
-# Electronics Project Template
+# Universal Motion Controller (UMC)
 
-A reusable starting point for organizing electronics and engineering projects. This template provides a consistent structure for documenting designs, storing project files, and tracking development progress.
+A reusable hardware control board designed for motion control and general-purpose automation projects.
 
-## Getting Started
+## Planned Features
 
-To start a new project:
-
-1. Select **Use this template** on GitHub.
-2. Choose **Create a new repository**.
-3. Enter the new project name and select its visibility.
-4. Clone the new repository to your computer.
-5. Update this README with the details of your project.
+- Stepper motor control
+- Servo control
+- Limit switch inputs
+- Serial communication
+- General-purpose I/O
 
 ## Repository Structure
 
 | Folder | Purpose |
 |---|---|
-| `Documentation/` | Project notes, notebook, datasheets, and references |
-| `Hardware/Schematics/` | Circuit schematics and design files |
-| `Hardware/PCB/` | PCB layouts and manufacturing files |
-| `Hardware/BOM/` | Bills of materials and component lists |
+| `Documentation/` | Project notes and design documentation |
+| `Hardware/` | Schematics, PCB layouts, and BOM |
 | `Firmware/` | Microcontroller firmware |
-| `Software/` | PC applications, scripts, and other software |
-| `Images/` | Project photos, diagrams, and screenshots |
-| `Resources/` | Additional project resources and useful files |
+| `Software/` | Supporting software |
+| `Images/` | Project photos and design images |
+| `Resources/` | Datasheets and references |
 
-## Documentation
+## Development Status
 
-Each project includes a documentation folder for recording development and design decisions.
+**In Development**
 
-The included `Project-Notebook-Template.docx` can be copied and renamed for the project. Use it to record:
-
-- Circuit designs and experiments
-- Calculations and measurements
-- Troubleshooting and observations
-- Design changes and improvements
-- Lessons learned
-
-Documentation does not need to be formal. The goal is to keep a record of the development process.
-
-## Notes
-
-- Not every project needs every folder.
-- Add additional folders as needed.
-- Keep related files together.
-- Update the project README as the design develops.
-- Use Git to track changes to schematics, firmware, and documentation.
+The initial application is a CNC pen plotter. The goal is to develop a reusable controller that can be adapted for other automation projects.
 
 ---
 
-**This repository is intended to be used as a template.** Create a new repository for each major project rather than developing projects directly in this repository.
+More detailed specifications, design information, and documentation will be added as development progresses.
