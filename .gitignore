@@ -1,6 +1,7 @@
 # KiCad temporary files
 .history/
 *.kicad_prl
+*.lck
 
 # Backup files
 *.bak
