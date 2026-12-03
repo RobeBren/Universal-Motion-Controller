@@ -110,9 +110,20 @@ constexpr uint8_t MICRO_SD_CS = 41;
 // ============================================================================
 
 constexpr uint8_t EXP_1 = 42;
-constexpr uint8_t EXP_2 = 43;    // Shared with UART_TX
-constexpr uint8_t EXP_3 = 44;    // Shared with UART_RX
+constexpr uint8_t EXP_2 = 43;    // UART_TX
+constexpr uint8_t EXP_3 = 44;    // UART_RX
 constexpr uint8_t EXP_4 = 47;
+
+
+// ============================================================================
+// Programming and Reset Configuration
+// ============================================================================
+
+// BOOT Button (GPIO0)
+constexpr uint8_t BOOT_BUTTON = 0;
+
+// RESET Button (EN)
+constexpr uint8_t RESET_BUTTON = 3;
 
 }
 
