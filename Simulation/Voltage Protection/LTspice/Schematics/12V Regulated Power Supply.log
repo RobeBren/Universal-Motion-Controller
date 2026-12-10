@@ -1,0 +1,20 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\broberts\Desktop\github\Universal-Motion-Controller\Simulation\Voltage Protection\LTspice\Schematics\12V Regulated Power Supply.net
+Start Time: Thu Dec 10 14:58:08 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Instance "u1:M1": Length shorter than recommended for a level 3 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.090 seconds.
+Total iterations: 2248
+
+Files loaded:
+C:\Users\broberts\Desktop\github\Universal-Motion-Controller\Simulation\Voltage Protection\LTspice\Schematics\12V Regulated Power Supply.net
+C:\Users\broberts\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\broberts\Desktop\github\Universal-Motion-Controller\Simulation\Voltage Protection\LTspice\Models\SMBJ15A.lib
+C:\Users\broberts\Desktop\github\Universal-Motion-Controller\Simulation\Voltage Protection\LTspice\Models\NP20P06S.lib
+C:\Users\broberts\Desktop\github\Universal-Motion-Controller\Simulation\Voltage Protection\LTspice\Models\BZX84C10.lib
+
