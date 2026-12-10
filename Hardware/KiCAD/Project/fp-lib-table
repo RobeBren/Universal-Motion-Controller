@@ -1,4 +1,4 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "Footprints") (type "KiCad") (uri "C:/Users/broberts/Desktop/Universal-Motion-Controller/Hardware/KiCAD/Libraries/Footprints") (options "") (descr ""))
+	(lib (name "UMC_Footprints") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Footprints/UMC_Footprints.pretty") (options "") (descr ""))
 )
