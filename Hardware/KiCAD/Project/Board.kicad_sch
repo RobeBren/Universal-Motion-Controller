@@ -5896,6 +5896,16 @@
 		)
 		(uuid "db80e889-7995-4851-bcb7-c5c5cf348596")
 	)
+	(text "Transient\nProtection"
+		(exclude_from_sim no)
+		(at 102.87 253.238 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+		)
+		(uuid "114f97db-dec3-412c-afc6-0a4dc26153a3")
+	)
 	(text "12V Input"
 		(exclude_from_sim no)
 		(at 65.532 259.08 0)
@@ -5996,16 +6006,6 @@
 		)
 		(uuid "7597aa45-07a9-4f6a-9b00-73a9e402a41d")
 	)
-	(text "Overcurrent\nProtection"
-		(exclude_from_sim no)
-		(at 173.482 354.076 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "99021a50-8812-4db8-9a0c-bd533c572c09")
-	)
 	(text "Switch JST Connectors"
 		(exclude_from_sim no)
 		(at 239.014 18.288 0)
@@ -6016,15 +6016,15 @@
 		)
 		(uuid "e46c65f6-d0a3-40b5-8dbf-db5cda364e54")
 	)
-	(text "Transient\nProtection"
+	(text "Overcurrent\nProtection"
 		(exclude_from_sim no)
-		(at 189.23 354.076 0)
+		(at 91.694 253.238 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.762 0.762)
 			)
 		)
-		(uuid "f0b9d159-9693-45a5-8734-7ddbba4f1df6")
+		(uuid "e618d98b-82e8-461f-badc-f8da1a09f340")
 	)
 	(junction
 		(at 77.47 20.32)
@@ -6087,6 +6087,12 @@
 		(uuid "26e37dfe-bec3-4094-97fa-b815d2ca771a")
 	)
 	(junction
+		(at 74.93 274.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2705a8cf-a4fd-4336-8170-f6d3f669756f")
+	)
+	(junction
 		(at 55.88 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6145,6 +6151,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3dfdecb5-5b23-4fda-8f12-b210b5ede8b6")
+	)
+	(junction
+		(at 101.6 261.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "424b0e26-c519-46bc-be42-3b0254405ca1")
 	)
 	(junction
 		(at 157.48 30.48)
@@ -6393,12 +6405,6 @@
 		(uuid "b2850c41-9295-4512-b44e-5604b9e90511")
 	)
 	(junction
-		(at 105.41 261.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b77a4765-c174-4daf-91d4-f5b9af504f0e")
-	)
-	(junction
 		(at 342.9 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6409,12 +6415,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb6bf545-ab0b-4fe2-a972-788a3d92b1d4")
-	)
-	(junction
-		(at 74.93 274.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bd2e0436-295f-4957-a88a-db01d81b86a6")
 	)
 	(junction
 		(at 241.3 260.35)
@@ -6880,7 +6880,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 271.78) (xy 105.41 274.32)
+			(xy 101.6 271.78) (xy 101.6 274.32)
 		)
 		(stroke
 			(width 0)
@@ -7630,7 +7630,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 264.16) (xy 105.41 261.62)
+			(xy 101.6 264.16) (xy 101.6 261.62)
 		)
 		(stroke
 			(width 0)
@@ -7850,7 +7850,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 261.62) (xy 86.36 261.62)
+			(xy 73.66 261.62) (xy 83.82 261.62)
 		)
 		(stroke
 			(width 0)
@@ -7930,7 +7930,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 274.32) (xy 74.93 274.32)
+			(xy 101.6 274.32) (xy 74.93 274.32)
 		)
 		(stroke
 			(width 0)
@@ -9050,7 +9050,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 261.62) (xy 105.41 261.62)
+			(xy 99.06 261.62) (xy 101.6 261.62)
 		)
 		(stroke
 			(width 0)
@@ -9800,7 +9800,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 261.62) (xy 120.65 261.62)
+			(xy 101.6 261.62) (xy 120.65 261.62)
 		)
 		(stroke
 			(width 0)
@@ -10959,7 +10959,7 @@
 		(uuid "6b6deeae-2e84-4ba3-97b6-b0225ffaa985")
 	)
 	(label "VIN_FUSED"
-		(at 104.14 261.62 0)
+		(at 100.33 261.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11367,7 +11367,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 105.41 267.97 270)
+		(at 101.6 267.97 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11377,7 +11377,7 @@
 		(dnp no)
 		(uuid "079288c7-0030-4af6-a006-bd921efe73b2")
 		(property "Reference" "D5"
-			(at 103.632 269.2401 90)
+			(at 99.822 269.2401 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11387,8 +11387,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" ""
-			(at 103.886 266.7001 90)
+		(property "Value" "SMBJ15A-Q"
+			(at 100.076 266.7001 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11398,8 +11398,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 105.41 267.97 0)
+		(property "Footprint" "Diode_SMD:D_SMB_Handsoldering"
+			(at 101.6 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11409,8 +11409,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 105.41 267.97 0)
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SMBJ-Q.pdf"
+			(at 101.6 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11421,7 +11421,7 @@
 			)
 		)
 		(property "Description" "TVS diode"
-			(at 105.41 267.97 0)
+			(at 101.6 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20378,7 +20378,7 @@
 	)
 	(symbol
 		(lib_id "UMC_Symbols:FuseHolder_696103101002")
-		(at 93.98 261.62 0)
+		(at 91.44 261.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20389,7 +20389,7 @@
 		(fields_autoplaced yes)
 		(uuid "cce6f002-1c34-4f3a-975e-7194d19eca89")
 		(property "Reference" "J7"
-			(at 93.98 256.54 0)
+			(at 91.44 256.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20399,7 +20399,7 @@
 			)
 		)
 		(property "Value" "FuseHolder_696103101002"
-			(at 93.98 259.08 0)
+			(at 91.44 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20409,7 +20409,7 @@
 			)
 		)
 		(property "Footprint" "UMC_Footprints:FuseHolder_696103101002"
-			(at 93.98 261.62 0)
+			(at 91.44 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20421,7 +20421,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/696103101002_Wurth_Elektronik.pdf"
-			(at 93.98 261.62 0)
+			(at 91.44 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20433,7 +20433,7 @@
 			)
 		)
 		(property "Description" "Fuse Block 20 A 250V 1 Circuit Cartridge Surface Mount"
-			(at 93.98 261.62 0)
+			(at 91.44 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20445,7 +20445,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/696103101002_Wurth_Elektronik.pdf"
-			(at 93.98 261.62 0)
+			(at 91.44 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20457,7 +20457,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Würth Elektronik"
-			(at 93.98 261.62 0)
+			(at 91.44 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20469,7 +20469,7 @@
 			)
 		)
 		(property "MPN" "696103101002"
-			(at 93.98 261.62 0)
+			(at 91.44 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20481,7 +20481,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/696103101002/W%25C3%25BCrth+Elektronik+Midcom/view-part/"
-			(at 93.98 261.62 0)
+			(at 91.44 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
