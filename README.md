@@ -17,9 +17,8 @@ A reusable hardware control board designed for motion control and general-purpos
 | `Documentation/` | Project notes and design documentation |
 | `Hardware/` | Schematics, PCB layouts, and BOM |
 | `Firmware/` | Microcontroller firmware |
-| `Software/` | Supporting software |
 | `Images/` | Project photos and design images |
-| `Resources/` | Datasheets and references |
+| `Resources/` | Datasheets |
 
 ## Development Status
 
